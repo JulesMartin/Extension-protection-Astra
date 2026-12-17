@@ -9,7 +9,10 @@
     "build:mac": "bash mac/build.sh",
     "test:compagnon": "node tests/compagnon.test.mjs",
     "test:mac": "bash tests/compagnon-mac.sh",
-    "test:protections": "node tests/protections.test.mjs"
+    "test:protections": "node tests/protections.test.mjs",
+    "paquet": "node outils/paquet.mjs",
+    "test:paquet": "npm run paquet && node tests/paquet.test.mjs",
+    "captures": "npm run paquet && node store/captures.mjs"
   },
   "devDependencies": {
     "@tensorflow-models/coco-ssd": "^2.2.3",

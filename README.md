@@ -1,6 +1,6 @@
 # Astra · protection en appel
 
-> **Tu veux juste l'installer ?** Suis le guide en 5 minutes : [INSTALLER.md](INSTALLER.md).
+> **Tu veux juste l'installer ?** Va sur la page d'Astra : https://julesmartin.github.io/Extension-protection-Astra/ (ou le guide [INSTALLER.md](INSTALLER.md)).
 
 Tu es en appel Google Meet ou Zoom et tu ouvres une page qui demande un mot de passe, un code ou des identifiants ? Astra affiche aussitôt une grosse alerte rouge : **« Stop, coupe ton micro et ta caméra »**. Quelqu'un dans l'appel pourrait voir ton écran ou t'entendre dicter tes identifiants.
 
@@ -180,7 +180,12 @@ npm run test:protections # seulement les 53 dernières
 npm run test:compagnon   # extension + compagnon Mac (Zoom simulé, deux navigateurs) ; quitte Astra avant (port 47823)
 npm run test:mac     # alerte du compagnon Mac : niveau, focus, saisie sécurisée, réglage « Pages d'identifiants » ; quitte Astra avant
 bash mac/build.sh    # construit mac/build/Astra.app
+npm run paquet       # dist/astra-<version>.zip pour le Chrome Web Store et Edge (sans la "key" du manifeste)
+npm run test:paquet  # ce zip, chargé tel quel (autre identifiant) : popup, alerte pendant un appel
+npm run captures     # images de la fiche (store/images/) et de la page de téléchargement (docs/images/)
 ```
+
+Publication : pas-à-pas du Chrome Web Store et textes à coller dans `store/PUBLIER.md` ; vidéo et ManyChat dans `diffusion/MANYCHAT.md`. La page de téléchargement est `docs/index.html`, servie par GitHub Pages.
 
 Options du compagnon Mac :
 - `--debug` : journal dans le terminal ;

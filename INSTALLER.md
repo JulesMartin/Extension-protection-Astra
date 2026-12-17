@@ -47,7 +47,7 @@ Clique sur le bouclier, section **Protections** : chaque protection s'active ou 
 - Ton navigateur peut te rappeler que des extensions en « mode développeur » sont activées : c'est normal pour une extension installée ainsi.
 - **Mettre à jour** : retélécharge le zip, remplace l'ancien dossier par le nouveau (même endroit), puis clique la flèche ↻ sous Astra dans la page des extensions.
 - **Désinstaller** : bouton « Supprimer » sous Astra dans la page des extensions, puis supprime le dossier.
-- Une version à installer en un clic depuis le Chrome Web Store arrive bientôt.
+- Une version à installer en un clic depuis le Chrome Web Store arrive bientôt. Ce jour-là, **supprime d'abord celle-ci** (bouton « Supprimer » sous Astra), sinon Astra tourne en double.
 - Tu utilises l'**appli Zoom** (pas Zoom dans le navigateur) ? Il faut en plus le compagnon Mac ou Windows, pour les plus à l'aise : voir le [README](README.md).
 
 Astra est gratuit, y compris pour un usage professionnel. Le code reste protégé : pas de copie, de modification ni de redistribution sans accord (voir [LICENSE](LICENSE)). Données : [CONFIDENTIALITE.md](CONFIDENTIALITE.md).

@@ -5,3 +5,5 @@ mac/build/
 *.mp4
 # Clé privée de l'extension : jamais dans le dépôt
 *.pem
+# Zip du Chrome Web Store (npm run paquet)
+dist/
