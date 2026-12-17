@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-17T14:15:34.162Z",
+  "date": "2026-12-17T14:50:01.816Z",
   "mesures": {
-    "imagesParSecondeSansTelephone": 3,
-    "frappeAutreOngletVersMuetMs": 0,
-    "retourMicroApresDerniereToucheMs": 1428,
+    "imagesParSecondeSansTelephone": 2.5,
+    "frappeAutreOngletVersMuetMs": 1,
+    "retourMicroApresDerniereToucheMs": 1353,
     "frappeDansMeetVersMuetMs": -1,
-    "cameraCoupeeVersAnalyseArreteeMs": 1,
+    "cameraCoupeeVersAnalyseArreteeMs": 2,
     "pisteArreteeParMeetVersAnalyseArreteeMs": 1,
-    "telephonePremiereCoupureMs": 1169,
-    "telephoneRecoupeMs": 354,
-    "telephoneArrierePlanMs": 339,
-    "telephoneNouvellePisteMs": 522
+    "telephonePremiereCoupureMs": 1290,
+    "telephoneRecoupeMs": 447,
+    "telephoneArrierePlanMs": 441,
+    "telephoneNouvellePisteMs": 436
   },
   "resultats": [
     {
@@ -41,12 +41,12 @@
     {
       "nom": "Faux micro : le son passe avant toute frappe",
       "ok": true,
-      "detail": "niveau 0.089"
+      "detail": "niveau 0.076"
     },
     {
       "nom": "Téléphone : analyse active pendant l'appel (caméra allumée, réglage actif)",
       "ok": true,
-      "detail": "{\"analyse\":true,\"images\":12,\"modele\":true,\"pause\":false,\"cameraId\":\"d2c98ab2b9dc2167c0584f07e8b38c5be714e2e7092c62b89620e251eed2d406\",\"piste\":\"live\"}"
+      "detail": "{\"analyse\":true,\"images\":10,\"modele\":true,\"pause\":false,\"cameraId\":\"e70276a187ff6035efca0b1b41a9aabce451d7b204302ba550771d2157aebf2f\",\"piste\":\"live\"}"
     },
     {
       "nom": "Téléphone : Astra lit la même caméra que Meet (pas une autre)",
@@ -66,7 +66,7 @@
     {
       "nom": "Frappe dans un autre onglet : micro de Meet muet",
       "ok": true,
-      "detail": "0 ms après la 1re touche ; niveau 0.0000"
+      "detail": "1 ms après la 1re touche ; niveau 0.0000"
     },
     {
       "nom": "Frappe : Meet garde son propre état (son bouton reste « allumé »)",
@@ -81,7 +81,7 @@
     {
       "nom": "Frappe : le micro revient seul après la dernière touche",
       "ok": true,
-      "detail": "1428 ms"
+      "detail": "1353 ms"
     },
     {
       "nom": "Frappe : le bandeau s'en va ensuite",
@@ -166,7 +166,7 @@
     {
       "nom": "Caméra coupée dans Meet : Astra arrête de la lire",
       "ok": true,
-      "detail": "1 ms"
+      "detail": "2 ms"
     },
     {
       "nom": "Aucune requête réseau hors Meet et extension (modèle chargé depuis l'extension)",
@@ -186,7 +186,7 @@
     {
       "nom": "Meet (piste arrêtée/rouverte) : analyse sur la caméra de Meet",
       "ok": true,
-      "detail": "{\"analyse\":true,\"images\":0,\"modele\":true,\"pause\":false,\"cameraId\":\"d2c98ab2b9dc2167c0584f07e8b38c5be714e2e7092c62b89620e251eed2d406\",\"piste\":\"live\"}"
+      "detail": "{\"analyse\":true,\"images\":0,\"modele\":true,\"pause\":false,\"cameraId\":\"e70276a187ff6035efca0b1b41a9aabce451d7b204302ba550771d2157aebf2f\",\"piste\":\"live\"}"
     },
     {
       "nom": "Meet arrête sa piste caméra : Astra arrête aussitôt la sienne (la lumière peut s'éteindre)",
@@ -201,12 +201,12 @@
     {
       "nom": "Caméra coupée par le bouton (piste arrêtée) : Astra arrête la sienne",
       "ok": true,
-      "detail": "5 ms"
+      "detail": "9 ms"
     },
     {
       "nom": "Téléphone à l'image : caméra coupée (1re fois, modèle à charger)",
       "ok": true,
-      "detail": "1169 ms après l'ouverture de Meet"
+      "detail": "1290 ms après l'ouverture de Meet"
     },
     {
       "nom": "Téléphone : le micro n'est pas touché",
@@ -226,7 +226,7 @@
     {
       "nom": "Caméra rallumée, téléphone toujours là : recoupée",
       "ok": true,
-      "detail": "354 ms après le rallumage"
+      "detail": "447 ms après le rallumage"
     },
     {
       "nom": "« Je le montre exprès » : bandeau « détection en pause pour cet appel »",
@@ -241,12 +241,12 @@
     {
       "nom": "« Réactiver » : la caméra est de nouveau coupée",
       "ok": true,
-      "detail": "369 ms"
+      "detail": "523 ms"
     },
     {
       "nom": "Meet en arrière-plan : téléphone vu et caméra coupée",
       "ok": true,
-      "detail": "onglet hidden ; 339 ms"
+      "detail": "onglet hidden ; 441 ms"
     },
     {
       "nom": "Réglage « téléphone » coupé : caméra laissée allumée",
@@ -276,7 +276,7 @@
     {
       "nom": "Caméra rouverte (nouvelle piste), téléphone toujours là : recoupée",
       "ok": true,
-      "detail": "522 ms après le rallumage"
+      "detail": "436 ms après le rallumage"
     }
   ]
 }

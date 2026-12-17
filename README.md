@@ -1,5 +1,7 @@
 # Astra · protection en appel
 
+> **Tu veux juste l'installer ?** Suis le guide en 5 minutes : [INSTALLER.md](INSTALLER.md).
+
 Tu es en appel Google Meet ou Zoom et tu ouvres une page qui demande un mot de passe, un code ou des identifiants ? Astra affiche aussitôt une grosse alerte rouge : **« Stop, coupe ton micro et ta caméra »**. Quelqu'un dans l'appel pourrait voir ton écran ou t'entendre dicter tes identifiants.
 
 - L'alerte apparaît **dès que le champ s'affiche** (10 à 25 ms dans les tests, 60 à 70 ms pour une fenêtre modale), avant que tu tapes quoi que ce soit. Tant qu'elle est rouge, le clavier est bloqué sur la page.
@@ -157,8 +159,8 @@ Si quelque chose ne se déclenche pas, envoie-moi le journal :
 
 © 2026 Jules Martin. Astra est sous **licence PolyForm Strict 1.0.0** (fichier `LICENSE`, le texte anglais fait foi). En résumé :
 
-- **permis** : l'utiliser pour toi, pour un usage personnel ou non commercial (étude, loisir, association, école…) ;
-- **interdit sans accord écrit** : le copier pour le redistribuer, le modifier ou s'en inspirer pour un autre logiciel, et tout usage commercial ;
+- **permis à tout le monde** : télécharger, installer et utiliser Astra tel que distribué (ce dépôt ou sa fiche officielle sur une boutique), pour tout usage, **y compris au travail** (appels clients, entreprise…). C'est l'« autorisation supplémentaire » en tête du fichier `LICENSE` ;
+- **interdit sans accord écrit** : le copier pour le partager ou le redistribuer (autre site, autre boutique), le modifier, le vendre, ou s'en inspirer pour un autre logiciel ;
 - **pas de garantie** : le logiciel est fourni tel quel.
 
 En tant qu'auteur, tu restes libre de le publier (Chrome Web Store, Edge…), de le vendre ou de changer de licence plus tard.
