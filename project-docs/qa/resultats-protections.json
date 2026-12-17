@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-17T14:15:34.162Z",
+  "mesures": {
+    "imagesParSecondeSansTelephone": 3,
+    "frappeAutreOngletVersMuetMs": 0,
+    "retourMicroApresDerniereToucheMs": 1428,
+    "frappeDansMeetVersMuetMs": -1,
+    "cameraCoupeeVersAnalyseArreteeMs": 1,
+    "pisteArreteeParMeetVersAnalyseArreteeMs": 1,
+    "telephonePremiereCoupureMs": 1169,
+    "telephoneRecoupeMs": 354,
+    "telephoneArrierePlanMs": 339,
+    "telephoneNouvellePisteMs": 522
+  },
+  "resultats": [
+    {
+      "nom": "Licence : extension/LICENSE.txt identique à LICENSE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Composants tiers : extension/vendor/NOTICES.txt identique à THIRD_PARTY_NOTICES.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "TensorFlow.js livré tel quel (identique au paquet npm)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "COCO-SSD livré tel quel (identique au paquet npm)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet : appel détecté, micro et caméra allumés",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Faux micro : le son passe avant toute frappe",
+      "ok": true,
+      "detail": "niveau 0.089"
+    },
+    {
+      "nom": "Téléphone : analyse active pendant l'appel (caméra allumée, réglage actif)",
+      "ok": true,
+      "detail": "{\"analyse\":true,\"images\":12,\"modele\":true,\"pause\":false,\"cameraId\":\"d2c98ab2b9dc2167c0584f07e8b38c5be714e2e7092c62b89620e251eed2d406\",\"piste\":\"live\"}"
+    },
+    {
+      "nom": "Téléphone : Astra lit la même caméra que Meet (pas une autre)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Téléphone : aucune coupure sans téléphone à l'image (≈ 4 s)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet passe en arrière-plan quand on tape ailleurs",
+      "ok": true,
+      "detail": "hidden"
+    },
+    {
+      "nom": "Frappe dans un autre onglet : micro de Meet muet",
+      "ok": true,
+      "detail": "0 ms après la 1re touche ; niveau 0.0000"
+    },
+    {
+      "nom": "Frappe : Meet garde son propre état (son bouton reste « allumé »)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Frappe : bandeau « micro coupé pendant que tu tapes » dans Meet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Frappe : le micro revient seul après la dernière touche",
+      "ok": true,
+      "detail": "1428 ms"
+    },
+    {
+      "nom": "Frappe : le bandeau s'en va ensuite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Raccourcis ⌘E / Ctrl+D et une touche seule hors champ : micro intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Espace maintenu (« appuyer pour parler ») : micro intact",
+      "ok": true,
+      "detail": "5 répétitions"
+    },
+    {
+      "nom": "Trois touches rapides hors champ : micro muet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Frappe dans Meet (discussion) : micro muet",
+      "ok": true,
+      "detail": "-1 ms"
+    },
+    {
+      "nom": "Micro déjà coupé dans Meet : pas de blocage ni de bandeau",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Popup : trois interrupteurs, tous actifs par défaut",
+      "ok": true,
+      "detail": "[[\"identifiants\",true],[\"telephone\",true],[\"clavier\",true]]"
+    },
+    {
+      "nom": "Popup : « Frappe au clavier » coupé est enregistré",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Réglage « clavier » coupé : la frappe ne touche plus au micro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Popup : « Frappe au clavier » réactivé",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Page de réglages : trois protections expliquées",
+      "ok": true,
+      "detail": "Pages d'identifiants | Téléphone visible (Google Meet) | Frappe au clavier"
+    },
+    {
+      "nom": "Page de réglages : « Pages d'identifiants » coupé est enregistré",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "« Pages d'identifiants » coupé : pas d'alerte sur la page de connexion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "« Pages d'identifiants » réactivé : l'alerte revient sur la page ouverte",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Réglage « téléphone » coupé : l'analyse de la caméra s'arrête",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Réglage « téléphone » réactivé : l'analyse reprend",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Caméra coupée dans Meet : Astra arrête de la lire",
+      "ok": true,
+      "detail": "1 ms"
+    },
+    {
+      "nom": "Aucune requête réseau hors Meet et extension (modèle chargé depuis l'extension)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Zoom web : appel détecté, micro allumé",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Frappe dans un autre onglet : micro de Zoom web muet (Zoom garde son état)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet (piste arrêtée/rouverte) : analyse sur la caméra de Meet",
+      "ok": true,
+      "detail": "{\"analyse\":true,\"images\":0,\"modele\":true,\"pause\":false,\"cameraId\":\"d2c98ab2b9dc2167c0584f07e8b38c5be714e2e7092c62b89620e251eed2d406\",\"piste\":\"live\"}"
+    },
+    {
+      "nom": "Meet arrête sa piste caméra : Astra arrête aussitôt la sienne (la lumière peut s'éteindre)",
+      "ok": true,
+      "detail": "1 ms"
+    },
+    {
+      "nom": "Caméra rallumée (nouvelle piste) : l'analyse reprend sur la nouvelle piste",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Caméra coupée par le bouton (piste arrêtée) : Astra arrête la sienne",
+      "ok": true,
+      "detail": "5 ms"
+    },
+    {
+      "nom": "Téléphone à l'image : caméra coupée (1re fois, modèle à charger)",
+      "ok": true,
+      "detail": "1169 ms après l'ouverture de Meet"
+    },
+    {
+      "nom": "Téléphone : le micro n'est pas touché",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Téléphone : bandeau « caméra coupée : un téléphone est visible »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Téléphone : l'état de l'appel voit la caméra coupée",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Caméra rallumée, téléphone toujours là : recoupée",
+      "ok": true,
+      "detail": "354 ms après le rallumage"
+    },
+    {
+      "nom": "« Je le montre exprès » : bandeau « détection en pause pour cet appel »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "En pause : caméra laissée allumée avec le téléphone (4 s)",
+      "ok": true,
+      "detail": "{\"analyse\":false,\"images\":0,\"modele\":true,\"pause\":true,\"cameraId\":null,\"piste\":null}"
+    },
+    {
+      "nom": "« Réactiver » : la caméra est de nouveau coupée",
+      "ok": true,
+      "detail": "369 ms"
+    },
+    {
+      "nom": "Meet en arrière-plan : téléphone vu et caméra coupée",
+      "ok": true,
+      "detail": "onglet hidden ; 339 ms"
+    },
+    {
+      "nom": "Réglage « téléphone » coupé : caméra laissée allumée",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Réglage réactivé : caméra coupée de nouveau",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Téléphone : aucune requête réseau hors Meet et extension",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet (piste arrêtée/rouverte) : téléphone vu, caméra coupée",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "… et Meet a bien arrêté sa piste caméra",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Caméra rouverte (nouvelle piste), téléphone toujours là : recoupée",
+      "ok": true,
+      "detail": "522 ms après le rallumage"
+    }
+  ]
+}

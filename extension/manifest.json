@@ -1,0 +1,88 @@
+{
+  "manifest_version": 3,
+  "name": "Astra · protection en appel",
+  "short_name": "Astra",
+  "version": "1.1.0",
+  "description": "En appel Meet ou Zoom : alerte sur les pages d'identifiants, coupe la caméra si un téléphone apparaît et le micro quand tu tapes.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp+GQpNFivNbBeFAHMin1vpwoNTSa0yBhRAwdGLfE15NMYmb79m3UFqRFHJhbrutf21HKypEhAHrXRUkSHVTNaItP7TyNh5yj2Yhgdla3JIrJaW1WRsleelmWjHZZCm1+uK2iTaFpQPG4+xkBcPB+dg5v7jvruoJzQ9JnmcX6RAvSmLuJXiY61ixN2KzWWy2HqEq1Hs+yVN7X3HjtlWZXF6skNgv9EPgZz2mURtP8Uy3ALMPAswn6ELLCoO2lXqHFfTDR552+4b2NizJJrSdnlXgYHfucEQRFMaWRTetgIdwzrVBPC4Q1oj5sjmJMp87cHKfQd0qW+7xi/3yGLm3+CQIDAQAB",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icones/16.png",
+    "32": "icones/32.png",
+    "48": "icones/48.png",
+    "128": "icones/128.png"
+  },
+  "action": {
+    "default_title": "Astra",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icones/16.png",
+      "32": "icones/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contenu/garde.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true
+    },
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://*.zoom.com/*"
+      ],
+      "js": [
+        "contenu/visio-main.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://*.zoom.com/*"
+      ],
+      "js": [
+        "contenu/visio.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "modeles/*"
+      ],
+      "matches": [
+        "https://meet.google.com/*"
+      ]
+    }
+  ],
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  }
+}

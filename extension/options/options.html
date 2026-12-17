@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Astra · Copyright (c) 2026 Jules Martin · PolyForm Strict 1.0.0 (voir LICENSE) -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astra · réglages</title>
+  <link rel="stylesheet" href="options.css">
+  <link rel="stylesheet" href="../commun/reglages.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="../icones/48.png" alt="" width="40" height="40">
+      <div><h1>Astra</h1><p>Protection en appel · réglages</p></div>
+    </header>
+
+    <section class="bloc">
+      <h2>Protections</h2>
+      <p class="aide">Chaque protection s'active ou se coupe seule. Tout est actif par défaut.</p>
+      <div id="reglages"></div>
+    </section>
+
+    <section class="bloc">
+      <h2>Ce qui reste sur ton ordinateur</h2>
+      <ul>
+        <li>Astra ne lit jamais ce que tu tapes dans un champ : seulement le type de champ (mot de passe, code…).</li>
+        <li>Pour le clavier, Astra sait seulement que tu tapes, jamais quelle touche.</li>
+        <li>Pour le téléphone, les images de ta caméra sont analysées dans ton navigateur par un modèle inclus dans l'extension. Rien n'est envoyé, rien n'est enregistré.</li>
+        <li>Astra n'a pas de serveur. Le seul échange se fait avec le compagnon Astra sur ton ordinateur (127.0.0.1), s'il est lancé.</li>
+      </ul>
+    </section>
+
+    <section class="bloc">
+      <h2>Licence</h2>
+      <p>© 2026 Jules Martin. Utilisation personnelle et non commerciale autorisée ; copie, modification, redistribution et usage commercial interdits sans accord écrit. Licence <a href="../LICENSE.txt" target="_blank">PolyForm Strict 1.0.0</a>.</p>
+      <p class="aide">Composants tiers inclus : TensorFlow.js et le modèle COCO-SSD (Google, licence Apache 2.0). <a href="../vendor/NOTICES.txt" target="_blank">Détails</a>.</p>
+    </section>
+    <footer id="pied"></footer>
+  </main>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

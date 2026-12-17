@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Astra · Copyright (c) 2026 Jules Martin · PolyForm Strict 1.0.0 (voir LICENSE) -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Astra</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="../commun/reglages.css">
+</head>
+<body>
+  <header>
+    <img src="../icones/32.png" alt="" width="22" height="22">
+    <div><h1>Astra</h1><p>Protection en appel</p></div>
+  </header>
+  <section id="appel" class="bloc"></section>
+  <section id="page" class="bloc"></section>
+  <section id="compagnon" class="bloc"></section>
+  <section class="bloc">
+    <div class="titre">Protections</div>
+    <div id="reglages"></div>
+    <a href="#" id="options" class="lien">Explications et réglages</a>
+  </section>
+  <button id="tester">Tester l'alerte sur cette page</button>
+  <details id="ignores" hidden>
+    <summary>Sites où l'alerte ne s'affiche pas</summary>
+    <ul id="liste"></ul>
+  </details>
+  <footer id="pied"></footer>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

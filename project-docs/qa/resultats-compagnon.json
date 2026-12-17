@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17T14:22:49.890Z",
+  "resultats": [
+    {
+      "nom": "L'extension se connecte au compagnon et reçoit « Zoom en réunion »",
+      "ok": true,
+      "detail": "[{\"app\":\"zoom\",\"camera\":true,\"cle\":\"zoom\",\"libelle\":\"Zoom (appli)\",\"local\":false,\"micro\":null,\"partage\":false}]"
+    },
+    {
+      "nom": "Zoom (appli) en réunion : alerte sur la page de connexion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Texte : Zoom (appli) + raccourcis ⌘⇧A / ⌘⇧V",
+      "ok": true,
+      "detail": "Stop, coupe ton micro et ta caméra Tu es en appel et cette page demande un mot de passe. C'est dangereux : quelqu'un dans l'appel pourrait voir ou entendre tes "
+    },
+    {
+      "nom": "Pas de bouton « Couper » pour l'appli Zoom (Astra ne peut pas la couper)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Compagnon arrêté : l'état Zoom est oublié et l'alerte disparaît",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet ouvert dans un autre navigateur : vu par le premier",
+      "ok": true,
+      "detail": "[[\"Google Meet\",\"Chromium\",true]]"
+    },
+    {
+      "nom": "Connexion Google dans le premier navigateur : alerte (Meet de l'autre navigateur)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet fermé dans l'autre navigateur : l'alerte disparaît",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-17T14:14:53.774Z",
+  "latences": {
+    "connexion": 19.1,
+    "differee": 2.8,
+    "google": 19.9,
+    "code": 21.3,
+    "cle-api": 18.7,
+    "modale": 71.2,
+    "ombre": 22.5,
+    "ombre-tardive": 5.8,
+    "ombre-fermee": 8.7,
+    "ombre-div-fermee": 7.7,
+    "composant-tardif": 99.5,
+    "beaucoup-champs": 14
+  },
+  "resultats": [
+    {
+      "nom": "Sans appel, page de connexion : pas d'alerte",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Sans appel : état « aucun appel »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet : appel détecté",
+      "ok": true,
+      "detail": "Google Meet micro=true caméra=true"
+    },
+    {
+      "nom": "Meet : micro et caméra vus allumés",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Alerte : connexion (e-mail + mot de passe)",
+      "ok": true,
+      "detail": "19 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Texte : « coupe ton micro et ta caméra »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Texte : « quelqu'un… pourrait voir ou entendre tes identifiants »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Texte : état Meet (micro allumé, caméra allumée)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pendant l'alerte, rien ne s'écrit dans le champ",
+      "ok": true,
+      "detail": "valeur=\"\""
+    },
+    {
+      "nom": "Alerte : champ ajouté après 0,8 s",
+      "ok": true,
+      "detail": "3 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : Google, étape e-mail (mot de passe caché)",
+      "ok": true,
+      "detail": "20 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : code de vérification (2FA)",
+      "ok": true,
+      "detail": "21 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : clé API",
+      "ok": true,
+      "detail": "19 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : modale de connexion qui s'ouvre",
+      "ok": true,
+      "detail": "71 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : formulaire dans un shadow DOM",
+      "ok": true,
+      "detail": "23 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : shadow DOM ouvert ajouté après le chargement",
+      "ok": true,
+      "detail": "6 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : shadow DOM fermé",
+      "ok": true,
+      "detail": "9 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : shadow DOM fermé sur un <div> ajouté plus tard",
+      "ok": true,
+      "detail": "8 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : composant défini 1,5 s après le chargement",
+      "ok": true,
+      "detail": "100 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : mot de passe après 450 cases à cocher",
+      "ok": true,
+      "detail": "14 ms après l'apparition du champ"
+    },
+    {
+      "nom": "Alerte : connexion dans une iframe d'un autre site",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pas d'alerte : newsletter (e-mail seul)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pas d'alerte : page normale",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pas d'alerte : formulaire de contact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pas d'alerte : recherche « mot de passe oublié »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Pas d'alerte : newsletter avec un lien « Se connecter »",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Mot de passe affiché en clair : page toujours vue comme sensible",
+      "ok": true,
+      "detail": "{\"sensible\":true,\"raison\":\"motdepasse\"}"
+    },
+    {
+      "nom": "Couper : les boutons de Meet passent à « coupé »",
+      "ok": true,
+      "detail": "true,true"
+    },
+    {
+      "nom": "Couper : l'alerte devient verte",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Couper : l'alerte disparaît ensuite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Couper : appel toujours en cours mais sans risque",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Micro rallumé dans Meet : l'alerte revient sur la page de connexion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Texte : micro allumé, caméra coupée",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "« J'ai coupé, continuer » : l'alerte se ferme",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Même site rechargé : pas de nouvelle alerte",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Caméra rallumée : l'alerte revient",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Quitter l'appel Meet : plus d'appel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Nouvel appel Meet détecté après rechargement",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Nouvel appel : l'alerte revient (« J'ai coupé » valait pour l'appel précédent)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Onglet Meet fermé : l'alerte disparaît",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Partage d'écran détecté",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Meet quitté pour une page de connexion dans le même onglet : aucune alerte ne reste (4 essais)",
+      "ok": true,
+      "detail": "0 restée(s) ; 0 brève(s), 0 ms au plus"
+    },
+    {
+      "nom": "Zoom (navigateur) : appel détecté, micro allumé",
+      "ok": true,
+      "detail": "[[\"Zoom (navigateur)\",true,true]]"
+    },
+    {
+      "nom": "Zoom (navigateur) : alerte sur la page de connexion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Zoom (navigateur) : « Couper » coupe micro et caméra",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "nom": "Popup : s'ouvre et affiche l'état",
+      "ok": true,
+      "detail": "Astra |  | Protection en appel"
+    }
+  ]
+}

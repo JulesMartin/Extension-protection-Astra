@@ -1,0 +1,21 @@
+{
+  "name": "astra-protection",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Astra : en appel Google Meet ou Zoom, alerte sur les pages d'identifiants, coupe la caméra si un téléphone apparaît et le micro quand tu tapes.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/extension.test.mjs && node tests/protections.test.mjs",
+    "build:mac": "bash mac/build.sh",
+    "test:compagnon": "node tests/compagnon.test.mjs",
+    "test:mac": "bash tests/compagnon-mac.sh",
+    "test:protections": "node tests/protections.test.mjs"
+  },
+  "devDependencies": {
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.22.0",
+    "puppeteer-core": "^26.2.0"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Jules Martin"
+}

@@ -1,0 +1,7 @@
+node_modules/
+mac/build/
+.DS_Store
+# Vidéos de Jules posées dans le dossier (pas du code)
+*.mp4
+# Clé privée de l'extension : jamais dans le dépôt
+*.pem
