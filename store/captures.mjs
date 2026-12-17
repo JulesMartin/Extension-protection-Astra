@@ -160,6 +160,22 @@ try {
     await enAppel(meet);
     const coupe = await attendreQue(() => meet.evaluate(() => document.getElementById("cam").getAttribute("data-is-muted") === "true"), { delai: 15000 });
     if (!coupe) throw new Error("caméra pas coupée par Astra");
+    // L'image de la caméra d'essai (rendu d'iPhone de macOS) a servi à déclencher la détection ; elle n'est pas
+    // redistribuable. Dans la vignette figée, on la remplace par un téléphone dessiné.
+    await meet.evaluate(() => {
+      const c = document.getElementById("fige"), x = c.getContext("2d");
+      const g = x.createLinearGradient(0, 0, 640, 480); g.addColorStop(0, "#6b7280"); g.addColorStop(1, "#d6c7a1");
+      x.fillStyle = g; x.fillRect(0, 0, 640, 480);
+      x.save(); x.translate(390, 250); x.rotate(0.12);
+      const rr = (l, t, w, h, r) => { x.beginPath(); x.roundRect(l, t, w, h, r); };
+      x.shadowColor = "rgba(0,0,0,.45)"; x.shadowBlur = 24; x.shadowOffsetY = 10;
+      x.fillStyle = "#111318"; rr(-78, -150, 156, 300, 26); x.fill();
+      x.shadowColor = "transparent";
+      const e = x.createLinearGradient(0, -136, 0, 136); e.addColorStop(0, "#3b5b8c"); e.addColorStop(1, "#1d2c47");
+      x.fillStyle = e; rr(-68, -136, 136, 272, 18); x.fill();
+      x.fillStyle = "#111318"; rr(-22, -132, 44, 12, 6); x.fill();
+      x.restore();
+    });
     await attendre(700);
     brut.telephone = await meet.screenshot();
     await navigateur.close();
@@ -245,7 +261,7 @@ try {
       <div style="font-size:38px;font-weight:720;margin-top:26px;line-height:1.15;letter-spacing:-.5px">Ton mot de passe n'a rien à faire dans ton appel</div>
       <div style="font-size:20px;opacity:.9;margin-top:14px">Extension gratuite · Meet et Zoom</div>
     </div>
-    <img src="${img(brut.telephone)}" style="position:absolute;left:640px;top:95px;width:720px;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35)">
+    <img src="${img(brut.telephone)}" style="position:absolute;left:600px;top:110px;width:640px;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35)">
   </div>`);
   await imageDocs("icone-32.png", 32, 32, `<img src="${icone}" style="width:32px;height:32px;display:block">`, { transparent: true });
   await imageDocs("icone-64.png", 64, 64, `<img src="${icone}" style="width:64px;height:64px;display:block">`, { transparent: true });
